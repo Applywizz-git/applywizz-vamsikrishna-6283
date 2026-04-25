@@ -67,7 +67,7 @@ const Preloader = ({ onComplete }: PreloaderProps) => {
           transition={{ duration: 0.5 }}
           className="mb-8"
         >
-          <h1 className="text-7xl md:text-9xl font-bold text-gradient mb-4">SG</h1>
+          <h1 className="text-7xl md:text-9xl font-bold text-gradient mb-4">VKG</h1>
           <motion.div
             initial={{ width: 0 }}
             animate={{ width: '100%' }}
@@ -82,7 +82,7 @@ const Preloader = ({ onComplete }: PreloaderProps) => {
           transition={{ delay: 0.5 }}
           className="text-xl md:text-2xl text-muted-foreground mb-12 font-light tracking-wide"
         >
-          DevOps Engineer Portfolio
+          Software Developer Portfolio
         </motion.p>
 
         {/* Progress Bar */}
@@ -130,3 +130,4 @@ const Preloader = ({ onComplete }: PreloaderProps) => {
 };
 
 export default Preloader;
+
